@@ -1,0 +1,177 @@
+{
+	Tools = ordered() {
+		Prisma = MacroOperator {
+			CtrlWZoom = false,
+			NameSet = true,
+			Inputs = ordered() {
+				MainInput1 = InstanceInput {
+					SourceOp = "Prisma1",
+					Source = "Input",
+				},
+				Input1 = InstanceInput {
+					SourceOp = "Prisma1",
+					Source = "Mode",
+					Name = "Mode",
+					Default = 0,
+				},
+				Input2 = InstanceInput {
+					SourceOp = "Prisma1",
+					Source = "Center",
+					Name = "Center",
+					DefaultX = 0.5,
+					DefaultY = 0.5,
+				},
+				Input3 = InstanceInput {
+					SourceOp = "Prisma1",
+					Source = "Angle",
+					Name = "Angle",
+					Default = 0.0,
+				},
+				Input4 = InstanceInput {
+					SourceOp = "Prisma1",
+					Source = "Offset",
+					Name = "Ghost Offset",
+					Default = 0.08,
+				},
+				Input5 = InstanceInput {
+					SourceOp = "Prisma1",
+					Source = "GhostOpacity",
+					Name = "Ghost Opacity",
+					Default = 0.8,
+				},
+				Input6 = InstanceInput {
+					SourceOp = "Prisma1",
+					Source = "Softness",
+					Name = "Edge Softness",
+					Default = 0.004,
+				},
+				Input7 = InstanceInput {
+					SourceOp = "Prisma1",
+					Source = "Mirror",
+					Name = "Mirror Ghost",
+					Default = 0,
+				},
+				Input8 = InstanceInput {
+					SourceOp = "Prisma1",
+					Source = "Facets",
+					Name = "Facets",
+					Default = 6,
+				},
+				Input9 = InstanceInput {
+					SourceOp = "Prisma1",
+					Source = "ClearRadius",
+					Name = "Clear Center",
+					Default = 0.12,
+				},
+				Input10 = InstanceInput {
+					SourceOp = "Prisma1",
+					Source = "RibWidth",
+					Name = "Rib Width",
+					Default = 0.06,
+				},
+				Input11 = InstanceInput {
+					SourceOp = "Prisma1",
+					Source = "GlassScale",
+					Name = "Glass Scale",
+					Default = 3.0,
+				},
+				Input12 = InstanceInput {
+					SourceOp = "Prisma1",
+					Source = "Strength",
+					Name = "Refraction",
+					Default = 0.5,
+				},
+				Input13 = InstanceInput {
+					SourceOp = "Prisma1",
+					Source = "DispersionGroup",
+					Name = "Dispersion",
+				},
+				Input14 = InstanceInput {
+					SourceOp = "Prisma1",
+					Source = "Dispersion",
+					Name = "Dispersion",
+					Default = 0.5,
+				},
+				Input15 = InstanceInput {
+					SourceOp = "Prisma1",
+					Source = "Samples",
+					Name = "Spectral Samples",
+					Default = 9,
+				},
+				Input16 = InstanceInput {
+					SourceOp = "Prisma1",
+					Source = "Rainbow",
+					Name = "Edge Rainbow",
+					Default = 0.3,
+				},
+				Input17 = InstanceInput {
+					SourceOp = "Prisma1",
+					Source = "RainbowWidth",
+					Name = "Rainbow Width",
+					Default = 0.015,
+				},
+				Input18 = InstanceInput {
+					SourceOp = "Prisma1",
+					Source = "FlareGroup",
+					Name = "Lens Flare",
+				},
+				Input19 = InstanceInput {
+					SourceOp = "Prisma1",
+					Source = "Flare",
+					Name = "Flare Amount",
+					Default = 0.0,
+				},
+				Input20 = InstanceInput {
+					SourceOp = "Prisma1",
+					Source = "Threshold",
+					Name = "Flare Threshold",
+					Default = 0.8,
+				},
+				Input21 = InstanceInput {
+					SourceOp = "Prisma1",
+					Source = "Ghosts",
+					Name = "Flare Ghosts",
+					Default = 4,
+				},
+				Input22 = InstanceInput {
+					SourceOp = "Prisma1",
+					Source = "GhostSpacing",
+					Name = "Ghost Spacing",
+					Default = 0.38,
+				},
+				Input23 = InstanceInput {
+					SourceOp = "Prisma1",
+					Source = "Halo",
+					Name = "Halo",
+					Default = 0.3,
+				},
+				Input24 = InstanceInput {
+					SourceOp = "Prisma1",
+					Source = "HaloRadius",
+					Name = "Halo Radius",
+					Default = 0.45,
+				},
+				Input25 = InstanceInput {
+					SourceOp = "Prisma1",
+					Source = "Mix",
+					Name = "Mix",
+					Default = 1.0,
+				},
+			},
+			Outputs = {
+				MainOutput1 = InstanceOutput {
+					SourceOp = "Prisma1",
+					Source = "Output",
+				}
+			},
+			ViewInfo = GroupInfo { Pos = { 0, 0 } },
+			Tools = ordered() {
+				Prisma1 = Fuse.Prisma {
+					CtrlWZoom = false,
+					ViewInfo = OperatorInfo { Pos = { 0, 0 } },
+				},
+			},
+		},
+	},
+	ActiveTool = "Prisma",
+}
